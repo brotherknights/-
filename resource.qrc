@@ -1,0 +1,35 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/GameHome.png</file>
+        <file>images/q151020-01.png</file>
+        <file>images/background.jpg</file>
+        <file>chesscards/pc_wuziqi.PNG</file>
+        <file>face/btn_avatar_a6.png</file>
+        <file>face/btn_avatar_a8.png</file>
+        <file>face/btn_avatar_a10.png</file>
+        <file>face/btn_avatar_a12.png</file>
+        <file>face/btn_avatar_a14.png</file>
+        <file>face/btn_avatar_a16.png</file>
+        <file>icon/avatar_7.png</file>
+        <file>icon/avatar_15.png</file>
+        <file>icon/avatar_23.png</file>
+        <file>icon/slotwait.png</file>
+        <file>chesscards/SNAKE.jpg</file>
+        <file>snakeresources/bg.png</file>
+        <file>snakeresources/apple.bmp</file>
+        <file>snakeresources/body.bmp</file>
+        <file>snakeresources/head0.bmp</file>
+        <file>snakeresources/head1.bmp</file>
+        <file>snakeresources/head2.bmp</file>
+        <file>snakeresources/head3.bmp</file>
+        <file>chesscards/FeiJiDaZhan.png</file>
+        <file>planeresources/back.jpg</file>
+        <file>planeresources/card.png</file>
+        <file>planeresources/flame.jpg</file>
+        <file>planeresources/foebig.jpg</file>
+        <file>planeresources/foemid.jpg</file>
+        <file>planeresources/foesma.jpg</file>
+        <file>planeresources/player.jpg</file>
+        <file>planeresources/player_mask.jpg</file>
+    </qresource>
+</RCC>
